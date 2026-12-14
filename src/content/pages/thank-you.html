@@ -32,13 +32,19 @@ eleventyExcludeFromCollections: true
 
       gtag('config', 'G-NL5GM2V231');
 
-      // ── Google Ads conversion ──────────────────────────────────────────────
-      // This page IS the conversion. Uncomment and fill in the real IDs from
-      // Google Ads → Goals → Conversions → (your "Lead submitted" action).
-      // gtag('event', 'conversion', {
-      //   'send_to': 'AW-XXXXXXXXXX/xxxxxxxxxxxxxxxxxxx'
-      // });
-      // ──────────────────────────────────────────────────────────────────────
+      // Google Ads: loads the tag, and swaps in a forwarding number for ad visitors
+      // so calls from the website are counted.
+      gtag('config', 'AW-17876153107');
+      gtag('config', 'AW-17876153107/Gop3CO31ocwdEJPmgcxC', {
+        'phone_conversion_number': '(919) 561-6223'
+      });
+
+      // Google Ads conversion: this page is the form lead.
+      gtag('event', 'conversion', {
+        'send_to': 'AW-17876153107/G5V4COr1ocwdEJPmgcxC',
+        'value': 1.0,
+        'currency': 'USD'
+      });
     </script>
 </head>
 <body>
